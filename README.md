@@ -24,7 +24,7 @@ insert objective here
 
 ## Dashboard
 
-- add screenshot of dashboard
+![Airbnb Dashboard](https://github.com/juliet-mitchell/Airbnb_Dashboard/blob/main/Airbnb_Dashboard.png)
 
 ## Project Insights
 
