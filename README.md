@@ -7,15 +7,20 @@ insert objective here
 
 ## Questions (KPIs)
 
-- insert
-- KPIs
-- here
-- Dashboard interaction (add dashboard image link here)
+- Average price of an Airbnb listing per Seattle zip code
+- Revenue of an Airbnb listing per week
+- Average price of an Airbnb listing per number of bedrooms
+- Number of rentals per number of bedrooms
 
 ## Process
-- add
-- process
-- here
+- Ensure data is cleaned and ready for analysis, checking for any missing values or anomalies
+- Check to make sure data type, format, and values are consistent
+- Import data into Tableau
+- Create bar chart showing average price per zip code and map for better visualization
+- plot the sum of the price of an Airbnb per week
+- Create bar chart showing the average price of an Airbnb per number of bedrooms
+- Generate a table showing the number of rentals per year per number of bedrooms
+- Combine all insights into one dashboard
 
 ## Dashboard
 
@@ -23,17 +28,19 @@ insert objective here
 
 ## Project Insights
 
-- add
-- inisghts
-- here
+- Demand drops for Airbnb listings as the number of bedrooms increases
+- The price per bedroom increases slowly
+- The most profitable area is the SoDo district with zip code 98134
+- The most profitable time to rent out the Airbnb is May to December
 
 ## Final Conclusion:
 
-- add conclusion here
+- Based off of our analysis the client should purchase a one to two bedroom home in the SoDo district, and rent out the Airbnb during the Winter and Summer seasons.
 
 ## Next Steps
 
-- add
-- next
-- steps
-- here
+- Include average price of home per zip code
+- Include average price of home per number of bedrooms
+- Include number of rentals per number of bedrooms in each zip code
+- Include multiple years of data to show trends over time
+
