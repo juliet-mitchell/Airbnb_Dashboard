@@ -1,6 +1,6 @@
 ﻿# Airbnb_Dashboard
 ## Project Objective
-insert objective here
+A client is looking to purchase a home in Seattle in order to rent it out at certain times of the year as an Airbnb listing. The client would like to know which area to purchase the home, when they should rent the home, and how large of a home they should purchase in order to maximize revenue.
 
 ## Dataset Used
 - <a href="https://github.com/juliet-mitchell/Airbnb_Dashboard/blob/main/Airbnb_Data.xlsx"> Airbnb Data </a>
